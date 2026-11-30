@@ -1,1 +1,23 @@
-venv/**/*
+# Python virtual environment
+.venv/
+venv/
+env/
+instagram_browser/
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
