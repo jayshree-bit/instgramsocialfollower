@@ -1,0 +1,10 @@
+.\.venv\Scripts\Activate.ps1
+C:\instagram_venv\Scripts\python.exe .\instagram_scrapper.py
+
+
+Set-Location "Z:\instagramsociallink"
+ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+python -m pip install streamlit pandas playwright pymongo openpyxl
+python -m playwright install chromium
+
+ .\.venv\Scripts\python.exe -m streamlit run app.py
